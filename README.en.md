@@ -10,6 +10,8 @@
 > **two-stage write gate** prevents accidentally creating or posting a document in
 > your live books. Auto-pagination, multi-cabinet, Russian-language search.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ilyautov-moysklad-mcp-ru-2349cdf3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ilyautov-moysklad-mcp-ru-2349cdf3)
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 [![PyPI](https://img.shields.io/pypi/v/moysklad-mcp-ru?label=pypi&color=B5491F)](https://pypi.org/project/moysklad-mcp-ru/)
 ![Tools](https://img.shields.io/badge/tools-32-2D7D4F)
